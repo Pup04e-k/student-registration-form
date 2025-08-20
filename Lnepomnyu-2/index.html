@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація студента</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="controls">
+        <select id="langSwitch">
+            <option value="uk">Українська</option>
+            <option value="en">English</option>
+        </select>
+        <button type="button" id="themeSwitch">🌙</button>
+    </div>
+    <form id="regForm">
+        <label id="labelName"></label>
+        <input type="text" id="name" />
+        <div class="error-message" id="nameError"></div>
+
+        <label id="labelSurname"></label>
+        <input type="text" id="surname" />
+        <div class="error-message" id="surnameError"></div>
+
+        <label id="labelEmail"></label>
+        <input type="email" id="email" />
+        <div class="error-message" id="emailError"></div>
+
+        <label id="labelAge"></label>
+        <input type="number" id="age" />
+        <div class="error-message" id="ageError"></div>
+
+        <label id="labelPassword"></label>
+        <input type="password" id="password" />
+        <div class="error-message" id="passwordError"></div>
+
+        <label id="labelConfirm"></label>
+        <input type="password" id="confirmPassword" />
+        <div class="error-message" id="confirmError"></div>
+
+        <button type="submit" id="submitBtn"></button>
+    </form>
+    <div class="success-message" id="successMsg"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
